@@ -1,4 +1,4 @@
-WALTZ AND JAM VR - v0.1.4
+WALTZ AND JAM VR - v0.1.4 (WIP)
 =========================
 
 <img width="1086" height="1448" alt="Waltz and Jam" src="https://github.com/user-attachments/assets/97cd2697-6ba4-4083-b22d-1f3b14991f6d" />
